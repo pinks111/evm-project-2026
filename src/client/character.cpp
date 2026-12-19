@@ -59,3 +59,5 @@ void Character::applyServerState(CharacterState newState)
 {
     state = newState;
 }
+
+#хочу в контрибуторы
